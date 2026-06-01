@@ -15,6 +15,9 @@ A simple web application that fetches jokes from a public API and displays a ran
 - JavaScript (ES6+)
 - Fetch API
 
+## Screenshot
+![alt text](image.png)
+
 ## Project Structure
 
 ```text
@@ -23,5 +26,3 @@ A simple web application that fetches jokes from a public API and displays a ran
 ├── style.css
 └── main.js
 
-## Screenshot
-![alt text](image.png)
